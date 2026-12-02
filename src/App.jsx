@@ -5,7 +5,7 @@ import whatsappLogo from './assets/whatsapp-logo.png'
 
 const CARDAPIO_URL = 'https://app.cardapioweb.com/cantinhobaiano'
 
-const WHATSAPP_URL = 'https://wa.me/5524999343582'
+const WHATSAPP_URL = 'https://wa.me/5524999091912'
 
 const GOOGLE_MAPS_URL =
   'https://www.google.com/maps/search/?api=1&query=Rua+Manchester+722+Ponte+Alta+Volta+Redonda+RJ+27267-150'
